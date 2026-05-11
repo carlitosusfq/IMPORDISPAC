@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMPORDISPAC CIA. LTDA</title>
+
+    <!-- Bootstrap y estilos -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white py-3">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="logo.png" alt="Logo Impordispac" class="logo-img">
+
+                <div class="ms-2">
+                    <h2 class="logo-title">IMPORDISPAC</h2>
+                    <h3 class="logo-subtitle">CIA. LTDA</h3>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="menu">
+                <ul class="navbar-nav gap-lg-3">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">INICIO</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="productos.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            PRODUCTOS
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="automoviles.html">Automóviles</a></li>
+                            <li><a class="dropdown-item" href="motocicletas.html">Motocicletas</a></li>
+                            <li><a class="dropdown-item" href="transmision.html">Transmisión</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="sucursales.html">SUCURSALES</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">CONTACTOS</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">NOSOTROS</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="inicio" class="section-space">
+        <div class="container">
+
+            <div class="hero-card row g-0 align-items-stretch">
+
+                <div class="col-lg-6 hero-content">
+                    <h1>Potencia y protección para tu vehículo!</h1>
+
+                    <p>
+                        En Impordispac importamos productos automotrices de alto rendimiento
+                        para conductores y talleres exigentes.
+                    </p>
+
+                    <p>
+                        Encuentra aceites, aditivos y repuestos confiables para mantener tu motor
+                        al máximo rendimiento.
+                    </p>
+
+                    <a href="https://wa.me/593963219743?text=Hola%20IMPORDISPAC!%20Quiero%20hacer%20un%20pedido."
+                            target="_blank"
+                            rel="noopener noreferrer"class="btn btn-light custom-btn">
+                            Haz tu Pedido!</a>
+                </div>
+
+                <div class="col-lg-6">
+                    <img src="aceite-de-motor.png" alt="Aceite de motor" class="hero-img">
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+
+    <!-- CATEGORÍAS -->
+    <section id="productos" class="section-space">
+        <div class="container text-center">
+
+            <h2 class="section-title">Categorías</h2>
+
+            <div class="row g-5 mt-3">
+
+                <div class="col-md-4">
+                    <div class="category-card">
+                        <h3>Automóviles</h3>
+                        <img src="Automóviles.png" alt="Automóviles">
+                        <p>
+                            Lubricantes y repuestos premium diseñados para maximizar la vida útil
+                            y el confort de tu vehículo diario.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="category-card">
+                        <h3>Motocicletas</h3>
+                        <img src="motocicletas.jpg" alt="Motocicletas">
+                        <p>
+                            Lubricantes y repuestos premium diseñados para maximizar la vida útil
+                            y el confort de tu vehículo diario.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="category-card">
+                        <h3>Transmisión</h3>
+                        <img src="Transmisión.jpg" alt="Transmisión">
+                        <p>
+                            Lubricantes y repuestos premium diseñados para maximizar la vida útil
+                            y el confort de tu vehículo diario.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <a href="productos.html" class="btn orange-btn mt-5">
+                Ver Productos
+            </a>
+
+        </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="section-space">
+        <div class="container text-center">
+
+            <h2 class="section-title">Beneficios</h2>
+
+            <div id="beneficiosCarousel" class="carousel slide benefits-box mt-4" data-bs-ride="carousel">
+
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <div class="benefit-card">
+                            <h3>CALIDAD GARANTIZADA</h3>
+                            <p>
+                                Trabajamos con productos Mannol de alto rendimiento, pensados para proteger
+                                el motor y mantener tu vehículo en excelentes condiciones.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="benefit-card">
+                            <h3>ASESORÍA PERSONALIZADA</h3>
+                            <p>
+                                Te ayudamos a elegir el lubricante, aditivo o repuesto adecuado según
+                                el tipo de vehículo y la necesidad de mantenimiento.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="benefit-card">
+                            <h3>VARIEDAD DE PRODUCTOS</h3>
+                            <p>
+                                Contamos con opciones para automóviles, motocicletas y transmisión,
+                                facilitando encontrar lo que necesitas en un solo lugar.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="benefit-card">
+                            <h3>ATENCIÓN RÁPIDA</h3>
+                            <p>
+                                Puedes contactarnos por WhatsApp, redes sociales o visitar nuestras
+                                sucursales para recibir una atención directa y eficiente.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev benefit-control" type="button" data-bs-target="#beneficiosCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+
+                <button class="carousel-control-next benefit-control" type="button" data-bs-target="#beneficiosCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+
+                <div class="carousel-indicators benefit-indicators">
+                    <button type="button" data-bs-target="#beneficiosCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Beneficio 1"></button>
+                    <button type="button" data-bs-target="#beneficiosCarousel" data-bs-slide-to="1" aria-label="Beneficio 2"></button>
+                    <button type="button" data-bs-target="#beneficiosCarousel" data-bs-slide-to="2" aria-label="Beneficio 3"></button>
+                    <button type="button" data-bs-target="#beneficiosCarousel" data-bs-slide-to="3" aria-label="Beneficio 4"></button>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- COMUNIDAD -->
+    <section class="section-space">
+        <div class="container text-center">
+
+            <h2 class="section-title">Comunidad</h2>
+
+            <div class="blue-box row align-items-center g-4 text-start mt-4">
+
+                <div class="col-lg-7">
+                    <h2>Únete a nuestra comunidad<br>en Tik Tok</h2>
+
+                    <p>
+                        Creamos contenido pensado para nuestra comunidad, respondiendo dudas reales
+                        sobre vehículos, cambios de aceite, tipos de fluidos y recomendaciones para
+                        mantener el motor en buen estado.
+                    </p>
+
+                    <a href="https://www.tiktok.com/@impordispac.cia.ltda?lang=en"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn orange-btn">
+                        Ir a Tik Tok
+                    </a>
+                </div>
+
+                <div class="col-lg-5 text-center">
+                    <img src="Tiktok.jpeg" alt="Comunidad TikTok" class="rounded-img">
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SUCURSALES -->
+    <section id="sucursales" class="section-space">
+        <div class="container text-center">
+
+            <h2 class="section-title">Sucursales</h2>
+
+            <div class="blue-box row align-items-center g-4 text-start mt-4">
+
+                <div class="col-lg-6">
+                    <h2>Estamos cerca de ti</h2>
+
+                    <p>
+                        Nuestras ubicaciones están pensadas para ofrecer una atención eficiente y
+                        accesible, facilitando a nuestros clientes encontrar productos automotrices
+                        y recibir soporte personalizado.
+                    </p>
+
+                    <a href="sucursales.html" class="btn orange-btn">
+                        Ver Ubicaciones
+                    </a>
+                </div>
+
+                <div class="col-lg-6 text-center">
+                    <img src="SucursalImpordispac.png" alt="Sucursal Impordispac" class="rounded-img">
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer mt-5">
+        <div class="container text-center">
+            <p>© 2026 IMPORDISPAC CIA. LTDA - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/593963219743?text=Hola%20IMPORDISPAC!%20Quiero%20hacer%20un%20pedido."
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer">
+        <img src="WhatsApp Logo.png" alt="WhatsApp">
+    </a>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
